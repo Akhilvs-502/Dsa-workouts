@@ -25,10 +25,10 @@
 
 // // let str="malayalasm";
 
+
 // function isPalindrome(str){
 // let res=str.split("").reverse().join("")
 // return res==str
-
 // }
 
 // console.log(isPalindrome("malayalam"));
@@ -83,7 +83,7 @@
 
 // console.log(linearSearch([1,2,3,4,5,6,7],3));
 
-// // Find all occurrences of an element in an array:
+// Find all occurrences of an element in an array:
 
 // function linearSearchMultiple(arr,target){
 //     let indices=[]
@@ -110,9 +110,6 @@
 // }
 
 // console.log(linearSearchLargestNumber([1,2,3,5,6,7,1,2,4,2]));
-
-
-
 
 
 
@@ -315,10 +312,9 @@ console.log(isPalindrome("malayalam"));
 //                prev=prev.next
 //             }            
 //             prev.next=node
-
 //         }
-
 //     }
+
 //     insert(value,index){
 //         const node=new Node(value)
 //         if(!this.head){
@@ -331,10 +327,9 @@ console.log(isPalindrome("malayalam"));
 //             }
 //             node.next=pre.next
 //             pre.next=node
-
-
 //         }
 //     }
+
 //     print(){
 //         let str=""
 //         let curr=this.head
@@ -343,7 +338,6 @@ console.log(isPalindrome("malayalam"));
 //         curr= curr.next
 //         }
 //         console.log(str);
-
 //     }
 
 //     getSize(){
@@ -360,6 +354,7 @@ console.log(isPalindrome("malayalam"));
 //             return size
 //         }
 //     }
+
 //     removeFrom(index){
 //         if(!this.head){
 //             return null

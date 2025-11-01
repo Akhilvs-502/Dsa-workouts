@@ -121,6 +121,7 @@
     // while (leftArr.length > i && rightArr.length > j ) {
     //     if (leftArr[i] <=rightArr[j]) {
     //         mergeArray.push(leftArr[i])
+    
     //         console.log(leftArr[i]);
     //         i++
     //     }
@@ -310,7 +311,7 @@
 //         return this.items[this.front]
 //     }
 //   }
-//   print(){
+//   print(){   
 //     if(this.size==0){
         
 //         console.log("Queue is empty");   
@@ -467,7 +468,7 @@
 //     }
 // }
 // }
-
+    
 
 // const table=new Hashtable(5)
 // table.set("name","akhil")
